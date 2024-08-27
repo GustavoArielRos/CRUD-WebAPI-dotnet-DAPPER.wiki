@@ -12,3 +12,9 @@
 * o serviço implementa a interface logo o serviço tem OBRIGATORIAMENTE ter todos os métodos existentes na interface
 * a comunicação é essa (o controle implementa a interface e pede para ela determinados métodos,a interface verifica o método solicitado e pede a implementação para o serviço, o serviço vai implementar a vai dar um retorno e esse retorno volta para o controle)
 * controle(pede para interface um método) --> interface(pede para o serviço a implementação desse método) -->Serviço(retorna o valor que foi retornado de toda implementação para o controle) esse é o ciclo
+
+# Program.cs
+
+* criar um serviço que faz a conexão, IUsuarioInterface esta conectado com o UsuarioService
+
+
