@@ -17,4 +17,16 @@
 
 * criar um serviço que faz a conexão, IUsuarioInterface esta conectado com o UsuarioService
 
+# IUsuarioInterface
 
+* método assícrono o retorno é uma task
+* dto, nos ajuda na transferência de dados
+* geralmente o dto é usado para retornar dados para visualização
+
+# DAPPER
+
+* ele não possui migration como entity framework
+
+# appsettings 
+
+* aqui a gente faz a string de conexão
