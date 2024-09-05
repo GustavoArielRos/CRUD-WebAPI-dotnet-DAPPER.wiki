@@ -23,6 +23,10 @@
 * dto, nos ajuda na transferência de dados
 * geralmente o dto é usado para retornar dados para visualização
 
+# UsuarioService
+
+* preciso instalar algunas pacotes(Dapper,System.Data.SqlClient,AutoMapper)
+
 # DAPPER
 
 * ele não possui migration como entity framework
