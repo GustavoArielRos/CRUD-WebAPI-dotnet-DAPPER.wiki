@@ -34,3 +34,6 @@
 # appsettings 
 
 * aqui a gente faz a string de conexão
+
+# ProfileAutoMapper
+
