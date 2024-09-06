@@ -29,6 +29,7 @@
 
 # DAPPER
 
+* a ideia é ao invés de usar as query no sql a gente usa no proprio código do aspnet
 * ele não possui migration como entity framework
 
 # appsettings 
